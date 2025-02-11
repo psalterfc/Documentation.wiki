@@ -25,13 +25,13 @@
 
 **If no picture is appearing on the TV screens;**
 
-Check that the correct HDMI output is selected on the TV
+1. Check that the correct HDMI output is selected on the TV
 
-No Signal on TV: Check SDI cable connections and ensure the correct input is selected on the TV.
+2. No Signal on TV: Check SDI cable connections and ensure the correct input is selected on the TV.
 
-No Streaming Output: Verify the ATEM Mini Pro and Streaming Bridge are on the same network.
+3. No Streaming Output: Verify the ATEM Mini Pro and Streaming Bridge are on the same network.
 
-Lag or Delay: Adjust streaming quality settings based on network bandwidth.
+4. Lag or Delay: Adjust streaming quality settings based on network bandwidth.
 
 This setup allows seamless video transmission from the ATEM Mini Pro to TV screens using the ATEM Streaming Bridge. 
 
