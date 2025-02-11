@@ -18,7 +18,10 @@
 
 
 
-Troubleshooting
+***
+
+
+### Troubleshooting
 
 **If no picture is appearing on the TV screens;**
 
