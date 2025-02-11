@@ -107,3 +107,8 @@ This setup allows seamless video transmission from the ATEM Mini Pro to TV scree
         * Try loading a different test image to confirm if it’s a logo issue.
        
         * Update ATEM Firmware using the latest version from Blackmagic Design.
+
+
+## Next Steps  
+- [Setting up the Lenovo Laptop (OBS and Zoom)](./Setting-up-the-Lenovo-and-HP-Laptop.md)  
+- [Setting up the HP Laptop (Easy Worship)](./Setting-up-the-Lenovo-and-HP-Laptop.md)  
