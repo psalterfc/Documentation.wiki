@@ -2,7 +2,7 @@
 
 There are a few devices you need to ensure are powered and turned on;
 
-# Power-On Instructions for ATEM Mini Pro Setup  
+# Power-On Instructions
 
 ## 1. Turn on the ATEM Mini Pro  
    - Ensure the power adapter is plugged in.  
