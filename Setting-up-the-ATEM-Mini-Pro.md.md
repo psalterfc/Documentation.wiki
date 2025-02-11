@@ -1,19 +1,20 @@
 1. **Displaying Images on the TV Screens**
 
-     On the ATEM Mini Pro, press the ON AIR or STREAM button.
+     - On the ATEM Mini Pro, press the ON AIR or STREAM button.
 
-     The video signal will be transmitted to the ATEM Streaming Bridge.
+     - The video signal will be transmitted to the ATEM Streaming Bridge.
 
-     The bridge will convert and output the signal via SDI to the connected TV screens.
+     -  The bridge will convert and output the signal via SDI to the connected TV screens.
 
 2. Turn on the church logo on the screen
 
-      A CCC Kings House Logo has been configured on the ATEM Mini Pro to appear in the top-left corner of the screen when activated.
+     -  A CCC Kings House Logo has been configured on the ATEM Mini Pro to appear in the top-left corner of the screen when activated.
+      
       Turn On the Logo
 
-      Press the ON AIR button under the DSK 1 section.
+      - Press the ON AIR button under the DSK 1 section.
       
-      Your logo will now overlay onto the live video feed.
+      - Your logo will now overlay onto the live video feed.
 
 
 
