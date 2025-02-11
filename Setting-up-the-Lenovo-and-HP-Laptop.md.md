@@ -1,27 +1,27 @@
 # How to Add Songs to an EasyWorship Schedule
 
- ## Step 1: Open EasyWorship
-*  Launch EasyWorship on your computer.
-*  Ensure you are in the Schedule tab.
+    ## Step 1: Open EasyWorship
+        *  Launch EasyWorship on your computer.
+        *  Ensure you are in the Schedule tab.
 
- ## Step 2: Add a Song to the Schedule
- ### _Option 1: Using the Search Feature_
-* In the Resource Area, click on the Songs tab.
-*  Use the Search Bar to find the song by title or lyrics.
-*  Drag and drop the song into the Schedule Area at the bottom.
+    ## Step 2: Add a Song to the Schedule
+        ### _Option 1: Using the Search Feature_
+        * In the Resource Area, click on the Songs tab.
+        *  Use the Search Bar to find the song by title or lyrics.
+        *  Drag and drop the song into the Schedule Area at the bottom.
 
- ### _Option 2: Adding a New Song_
-*  In the Resource Area, click the Songs tab.
-*  Click New Song (or press Ctrl + N).
-*  Enter the Title, Lyrics, and any additional details.
-*  Click OK to save the song.
-*  Drag and drop the newly created song into the Schedule Area.
+    ### _Option 2: Adding a New Song_
+        *  In the Resource Area, click the Songs tab.
+        *  Click New Song (or press Ctrl + N).
+        *  Enter the Title, Lyrics, and any additional details.
+        *  Click OK to save the song.
+        *  Drag and drop the newly created song into the Schedule Area.
 
- ## Step 3: Adjust Song Order
-*  Rearrange songs in the Schedule Area by dragging them into the correct order.
-*  Right-click a song to rename, duplicate, or remove it from the schedule.
+    ## Step 3: Adjust Song Order
+        *  Rearrange songs in the Schedule Area by dragging them into the correct order.
+        *  Right-click a song to rename, duplicate, or remove it from the schedule.
 
- ## Step 4: Save the Schedule
-*  Click File > Save Schedule As…
-*  Choose a location and enter a filename (e.g., SundayService.ewsx).
-*  Click Save.
+    ## Step 4: Save the Schedule
+        *  Click File > Save Schedule As…
+        *  Choose a location and enter a filename (e.g., SundayService.ewsx).
+        *  Click Save.
