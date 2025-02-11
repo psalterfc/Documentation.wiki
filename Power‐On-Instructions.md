@@ -23,6 +23,5 @@
 
 ## Next Steps  
 - [Setting up the ATEM Mini Pro](./Setting-up-the-ATEM-Mini-Pro.md)  
-- [Setting up the ATEM Streaming Bridge](./Setting-up-the-ATEM-Streaming-Bridge.md)  
-- [Setting up the Lenovo and HP Laptop](./Setting-up-the-Lenovo-and-HP-Laptop.md)  
-- [Setting up the Ethernet Switch](./Setting-up-the-Ethernet-Switch.md)
+- [Setting up the Lenovo Laptop (OBS)](./Setting-up-the-Lenovo-Laptop-OBS.md) 
+- [Setting up the HP Laptop (Easyworship)](./Setting-up-the-HP-Laptop-easyworship.md)
