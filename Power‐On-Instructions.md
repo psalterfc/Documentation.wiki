@@ -1,5 +1,4 @@
 
-# Power-On Instructions
 
 ## 1. Turn on the ATEM Mini Pro  
    - Ensure the power adapter is plugged in.  
