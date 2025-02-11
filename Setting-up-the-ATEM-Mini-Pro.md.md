@@ -1,4 +1,4 @@
-1. **Displaying Images on the TV Screens**
+## 1. **Displaying Images on the TV Screens**
 
      - On the ATEM Mini Pro, press the ON AIR or STREAM button.
 
@@ -6,7 +6,7 @@
 
      -  The bridge will convert and output the signal via SDI to the connected TV screens.
 
-2. Turn on the church logo on the screen
+## 2. Turn on the church logo on the screen
 
      -  A CCC Kings House Logo has been configured on the ATEM Mini Pro to appear in the top-left corner of the screen when activated.
       
