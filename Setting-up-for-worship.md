@@ -2,7 +2,7 @@
 
 There are a few devices you need to ensure are powered and turned on;
 
-### > * Atem Mini Pro
+Atem Mini Pro
 ![Atem mini](https://www.scan.co.uk/images/products/xlarge/3208830-xl-c.jpg)
 > > The power connector for the Blackmagic Atem Mini is a screw-like connector. Ensure this is tightly screwed to prevent disconnections.
 
