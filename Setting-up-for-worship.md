@@ -1,6 +1,3 @@
-1. **# Power Connections**
-
-There are a few devices you need to ensure are powered and turned on;
 
 # Power-On Instructions
 
