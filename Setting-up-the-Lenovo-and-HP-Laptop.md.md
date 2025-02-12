@@ -24,6 +24,7 @@
         *  In the Resource Area, click the Songs tab.
  
         *  Click New Song (or press Ctrl + N).
+            Songs can either be typed manually from the Hymn book or copied from this site - Holy Saviour Hymn Site
  
         *  Enter the Title, Lyrics, and any additional details.
  
