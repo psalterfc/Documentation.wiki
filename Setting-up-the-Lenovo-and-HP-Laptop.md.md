@@ -29,7 +29,7 @@
              
              - If songs are copied, ensure this is pasted in a text file on your computer so that all customisations are stripped before copying into Easyworship.
 
-             - Follow this format for adding songs to the Easyworship songs database [[Easyworship-Hymn-Format]]
+             - Follow this format for adding songs to the Easyworship songs database [database](Easyworship-Hymn-Format.md)
  
         *  Enter the Title, Lyrics, and any additional details.
  
