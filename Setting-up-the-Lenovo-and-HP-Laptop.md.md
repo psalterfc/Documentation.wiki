@@ -24,7 +24,7 @@
         *  In the Resource Area, click the Songs tab.
  
         *  Click New Song (or press Ctrl + N).
-            Songs can either be typed manually from the Hymn book or copied from this site - Holy Saviour Hymn Site
+            Songs can either be typed manually from the Hymn book or copied from this site - [CCC Hymns](https://cccholysaviourparish.co.uk/wp-content/uploads/2017/04/CCC-Hymns.pdf)
  
         *  Enter the Title, Lyrics, and any additional details.
  
