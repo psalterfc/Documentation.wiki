@@ -24,7 +24,11 @@
         *  In the Resource Area, click the Songs tab.
  
         *  Click New Song (or press Ctrl + N).
-            Songs can either be typed manually from the Hymn book or copied from this site - [CCC Hymns](https://cccholysaviourparish.co.uk/wp-content/uploads/2017/04/CCC-Hymns.pdf)
+             - Songs can either be typed manually from the Hymn book or copied from this site - [CCC Hymns](https://cccholysaviourparish.co.uk/wp-content/uploads/2017/04/CCC-Hymns.pdf)
+             
+             - If songs are copied, ensure this is pasted in a text file on your computer so that all customisations are stripped before copying into Easyworship.
+
+             - Follow this format for adding songs to the Easyworship songs database 
  
         *  Enter the Title, Lyrics, and any additional details.
  
