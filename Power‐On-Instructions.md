@@ -9,7 +9,11 @@
    - The device should power on automatically.  
    - Wait for the connection to establish.  
 
-## 3. Power on the Lenovo and HP Laptop  
+## 4. Turn on the Superjoy PTZ Controller 
+   - Ensure the power adapter is plugged in.  
+   - Torn on the switch behind the Superjoy PTZ Controller.  
+
+## 5. Power on the Lenovo and HP Laptop  
    - Press the **Power Button**.  
    - Ensure it is connected to power.  
    - Wait for the operating system to load.
