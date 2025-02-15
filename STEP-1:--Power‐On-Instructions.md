@@ -25,8 +25,3 @@
 - If the ATEM Mini Pro does not detect the streaming bridge, check the network settings.  
 - Restart devices if connectivity issues occur.  
 
-## Next Steps  
-- [Setting up the ATEM Mini Pro](./Setting-up-the-ATEM-Mini-Pro.md)  
-- [Setting up the HP Laptop (Easyworship)](./STEP-3:-Setup-Easyworship-on-HP-Laptop.md)
-- [Setting up the Lenovo Laptop (OBS)](./STEP-4:-Setup-OBS-on--Lenovo-Laptop.md)
-- [Create a Facebook Live Streaming Event](./STEP-5:-Create-a-Facebook-Live-Streaming-Event.md) 
