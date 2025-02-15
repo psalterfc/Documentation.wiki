@@ -26,3 +26,8 @@
    - Check ATEM Software Control to confirm the switcher is connected.  
    - Ensure drivers and firmware are up to date.  
 
+---
+### Tags
+`OBS` `ATEM Mini Pro` 
+### Author
+[Olayemi Fakorede]

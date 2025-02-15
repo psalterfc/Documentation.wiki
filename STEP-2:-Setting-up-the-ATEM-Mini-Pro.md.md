@@ -109,3 +109,8 @@ This setup allows seamless video transmission from the ATEM Mini Pro to TV scree
         * Update ATEM Firmware using the latest version from Blackmagic Design.
 
 
+---
+### Tags
+`Downstream Key` `logo` `ATEM Mini Pro` `TV` 
+### Author
+[Olayemi Fakorede]

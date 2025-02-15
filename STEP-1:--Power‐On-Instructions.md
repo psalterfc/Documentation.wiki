@@ -25,3 +25,8 @@
 - If the ATEM Mini Pro does not detect the streaming bridge, check the network settings.  
 - Restart devices if connectivity issues occur.  
 
+---
+### Tags
+`ATEM Mini Pro` `Laptops` `Lenovo` 
+### Author
+Olayemi Fakorede

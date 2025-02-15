@@ -56,3 +56,9 @@
   *  Choose a location and enter a filename (e.g., SundayService.ewsx).  
 
   *  Click Save.
+
+  ---
+### Tags
+`Hymn` `EasyWorship` 
+### Author
+[Olayemi Fakorede]
