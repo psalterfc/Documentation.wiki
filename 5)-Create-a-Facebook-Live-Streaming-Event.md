@@ -24,4 +24,13 @@
 7. **Start Streaming**: Click on **Start streaming**
 8. **Go live now**: On Facebook, when your event starts, go live using your streaming setup.
 
-Would you like more detailed instructions on any of these steps?
+### Conclusion
+You have successfully created a live video event on Facebook and set up streaming using OBS. Now you can go live and engage with your audience in real-time.
+
+---
+### Tags
+`Facebook` `Live Video` `Streaming` `OBS` `Event` `Social Media` 
+### Author
+[John Doe](
+
+
