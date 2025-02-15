@@ -31,6 +31,6 @@ You have successfully created a live video event on Facebook and set up streamin
 ### Tags
 `Facebook` `Live Video` `Streaming` `OBS` `Event` `Social Media` 
 ### Author
-[John Doe](
+[Olayemi Fakorede]
 
 
