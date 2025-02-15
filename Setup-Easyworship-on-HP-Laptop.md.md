@@ -1,4 +1,6 @@
-## How to Add Songs to an EasyWorship Schedule  
+## **EASYWORSHIP SOFTWARE**
+
+### How to Add Songs to an EasyWorship Schedule  
 
  Step 1: Open EasyWorship  
        
