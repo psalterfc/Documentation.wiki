@@ -28,4 +28,4 @@
 ## Next Steps  
 - [Setting up the ATEM Mini Pro](./Setting-up-the-ATEM-Mini-Pro.md)  
 - [Setting up the HP Laptop (Easyworship)](./STEP-3:-Setup-Easyworship-on-HP-Laptop.md)
-- [Setting up the Lenovo Laptop (OBS)](./Setting-up-the-Lenovo-Laptop-OBS.md) 
+- [Setting up the Lenovo Laptop (OBS)](./STEP-4:-Setup-OBS-on--Streaming-Laptop.md) 
