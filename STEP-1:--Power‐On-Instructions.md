@@ -29,4 +29,4 @@
 - [Setting up the ATEM Mini Pro](./Setting-up-the-ATEM-Mini-Pro.md)  
 - [Setting up the HP Laptop (Easyworship)](./STEP-3:-Setup-Easyworship-on-HP-Laptop.md)
 - [Setting up the Lenovo Laptop (OBS)](./STEP-4:-Setup-OBS-on--Lenovo-Laptop.md)
-- [Setting up the Lenovo Laptop (OBS)](./STEP-5:-Create-a-Facebook-Live-Streaming-Event.md) 
+- [Create a Facebook Live Streaming Event](./STEP-5:-Create-a-Facebook-Live-Streaming-Event.md) 
