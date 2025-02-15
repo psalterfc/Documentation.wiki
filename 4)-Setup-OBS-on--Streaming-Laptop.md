@@ -1,4 +1,4 @@
-###  Check that ATEM switcher is connected to OBS Software
+###  ATEM Switcher to OBS Connection
  To check if your ATEM switcher is activated as a video capture device in OBS, follow these steps:  
 
 1. **Check the USB-C connection**  
